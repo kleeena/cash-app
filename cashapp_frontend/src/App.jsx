@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import './App.css';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import Navbar from './components/Navbar.jsx'
 import Landing from './components/Landing.jsx'
 import Landing_login from './components/Landing_login.jsx'
@@ -36,6 +37,7 @@ function App() {
       {/* Redirect unknown routes */}
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
+    <SpeedInsights />
   </BrowserRouter>
 
   )
