@@ -10,6 +10,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@vercel/speed-insights": "^2.0.0",
     "axios": "^1.8.1",
     "browserify": "^17.0.1",
     "react": "^19.0.0",
